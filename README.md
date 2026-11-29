@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35575910/README.md)
 # Capsule
 
 A lightweight API service written in Go, ready to run locally or in Docker.
